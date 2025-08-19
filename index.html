@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inspirational Quotes</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="section">
+      <div class="container">
+        <div class="header">
+          <h1 class="title">✨ Inspirational Quote</h1>
+          <div class="sub">Quotable API + Axios</div>
+        </div>
+
+        <form id="quoteForm" class="row cols-3">
+          <input id="tagInput" placeholder="Tag (e.g. inspirational, wisdom)" />
+          <input id="authorInput" placeholder="Author (optional)" />
+          <button class="btn" id="btnQuote">Get Quote</button>
+        </form>
+
+        <div class="card" style="margin-top: 1rem">
+          <blockquote
+            id="quoteText"
+            style="font-size: 1.2rem; line-height: 1.6"
+          ></blockquote>
+          <div id="quoteAuthor" class="kv">
+            <span class="label">—</span><span></span>
+          </div>
+          <div id="quoteTags" class="flex" style="margin-top: 0.5rem"></div>
+        </div>
+
+        <div id="quoteError" class="footer-note"></div>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
